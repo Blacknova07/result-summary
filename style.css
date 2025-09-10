@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    font-family:"Hanken Grotesk", sans-serif ;
+}
+
+.box{
+    max-width: 1440px;
+    display:flex;
+    justify-content: space-between;
+    background-color: white;
+    box-shadow: 0px 15px 20px rgba(0,0,0,0.1);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 15px;
+}
+
+.your-result{
+    background: linear-gradient(180deg, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    color: white;
+    width: 50%;
+    border-radius: 15px;
+    text-align: center;
+    padding: 30px 40px;
+}
+
+.circle{
+    background: linear-gradient(hsla(256, 72%, 46%, 1),hsla(241, 72%, 46%, 0));
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto;
+}
+
+.your-result span{
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.your-result p{
+    font-size: 18px;
+    color: hsl(241, 100%, 89%);
+}
+
+h3{
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.summary{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.summary h4{
+    padding: 20px 30px;
+}
+
+.reaction{
+    width: 80%;
+    margin: 5px auto;
+    display: flex;
+    justify-content: space-between; 
+    padding: 10px 20px;
+    color: hsl(0, 100%, 67%);
+    border-radius: 10px;
+    background-color: hsl(353, 100%, 98%);  
+}
+
+.memory{
+    width: 80%;
+    margin: 5px auto;
+    display: flex;
+    justify-content: space-between; 
+    padding: 10px 20px;
+    color: hsl(39, 100%, 56%);
+    border-radius: 10px;
+    background-color:hsl(33, 100%, 98%);  
+}
+
+.verbal{
+    margin: 5px auto;
+    width: 80%;
+    display: flex;
+    justify-content: space-between; 
+    padding: 10px 20px;
+    color: hsl(166, 100%, 37%);
+    border-radius: 10px;
+    background-color: hsl(158, 73%, 97%);  
+}
+
+.visual{
+    width: 80%;
+    margin: 5px auto;
+    display: flex;
+    justify-content: space-between; 
+    padding: 10px 20px;
+    color:  hsl(234, 85%, 45%);
+    border-radius: 10px;
+    background-color:hsl(240, 83%, 98%);  
+}
+
+.icon{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.text{
+    display: flex;
+    gap: 5px;
+}
+
+.overall{
+    color:  hsl(241, 100%, 89%);
+    font-weight: 600;
+}
+
+.button{
+    width: 80%;
+    margin: 20px auto;
+    padding: 15px 0;
+    text-align: center;
+    background: linear-gradient(180deg, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    color: white;
+    border-radius: 25px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .box{
+        flex-direction: column;
+        width: 90%;
+        max-width: 375px;
+        margin:50px auto;
+        border-radius: 0px;
+        position: static;
+        transform: none;
+
+    }
+    .your-result, .summary{
+        width: 100%;
+        border-radius: 0 0 15px 15px ;
+    }
+    .reaction, .memory, .verbal, .visual{
+        width: 90%;
+        font-size: 18px;
+    }
+
+    .button{
+        width: 90%;
+        margin-bottom: 30px; 
+        background: #303b59;
+       }
+}
